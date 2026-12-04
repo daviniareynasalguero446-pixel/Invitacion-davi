@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8e9ec">
+<meta name="description" content="Invitación a la graduación de Davinia Reyna Salguero, Promo 2026.">
+<title>Davinia Reyna Salguero · Promo 2026</title>
+<style>
+:root{
+ --bg:#f8edf0; --paper:#fffaf8; --paper2:#fff5f4; --rose:#d7aab4;
+ --rose-dark:#a96f7d; --rose-deep:#87515f; --ink:#74505a; --muted:#a17f86;
+ --gold:#c9ad91; --line:#dfc0c6; --shadow:rgba(119,70,82,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 50% 0%,#fff9f8 0,#f8edf0 55%,#f1dfe4 100%);
+ color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button,a{font:inherit}
+main{padding:22px 12px 48px}
+.wrap{max-width:690px;margin:auto}
+.sheet{
+ position:relative;background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(255,248,247,.98));
+ padding:clamp(27px,6vw,58px) clamp(18px,6vw,52px); margin:0 auto 24px;
+ border:1px solid var(--rose); box-shadow:0 18px 48px var(--shadow);
+}
+.sheet:before{content:"";position:absolute;inset:9px;border:1px solid #e7cbd0;pointer-events:none}
+.sheet:after{content:"";position:absolute;inset:15px;border:1px solid rgba(201,173,145,.65);pointer-events:none}
+.ornate{
+ position:relative; isolation:isolate; padding:clamp(24px,5vw,42px) clamp(14px,4vw,30px);
+ text-align:center; background:var(--paper); border:2px solid var(--rose-dark);
+ outline:1px solid var(--gold); outline-offset:4px;
+ box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px #e8cbd1, 0 8px 22px rgba(130,78,91,.08);
+}
+.ornate:before,.ornate:after{
+ content:"";position:absolute;inset:7px;pointer-events:none;border:1px solid var(--line);
+}
+.ornate:after{inset:12px;border:1px dashed rgba(201,173,145,.72)}
+.corner{position:absolute;z-index:2;width:38px;height:38px;color:var(--rose-dark);font-size:28px;line-height:1}
+.tl{top:4px;left:7px}.tr{top:4px;right:7px;transform:scaleX(-1)}
+.bl{bottom:4px;left:7px;transform:scaleY(-1)}.br{bottom:4px;right:7px;transform:scale(-1)}
+.flourish{color:var(--rose-dark);letter-spacing:.32em;font-size:16px}
+.kicker{text-transform:uppercase;letter-spacing:.28em;font:10px Arial,sans-serif;color:var(--muted)}
+h1{font-weight:normal;font-size:clamp(34px,8vw,57px);line-height:1.02;color:var(--rose-deep);margin:18px 0 10px}
+h2{font-weight:normal;font-style:italic;font-size:clamp(25px,6vw,36px);color:var(--rose-deep);margin:12px 0}
+.sub{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.3em;color:var(--muted)}
+.cap{width:48px;height:39px;display:block;margin:20px auto 15px}
+.cover{min-height:calc(100svh - 44px);display:grid;place-items:center}
+.cover-card{width:min(100%,470px);padding:18px;background:linear-gradient(135deg,#f7e7eb,#fffaf8 48%,#f4e1e5);border:1px solid #d6aab4;box-shadow:0 22px 55px var(--shadow)}
+.cover-inner{padding:clamp(38px,9vw,65px) 22px}
+.cover h1{font-size:clamp(37px,9vw,59px)}
+.open-btn,.map-btn{
+ display:inline-block;cursor:pointer;text-decoration:none;margin-top:20px;padding:13px 25px;
+ color:#fffaf8;background:linear-gradient(135deg,#b77f8c,#98616f);
+ border:1px solid #8e5967;outline:1px solid #d7b1b8;outline-offset:3px;
+ text-transform:uppercase;letter-spacing:.17em;font:10px Arial,sans-serif;transition:.2s;
+}
+.open-btn:hover,.map-btn:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.hidden{display:none!important}
+.reveal{animation:reveal .8s ease both}
+@keyframes reveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.invite-head{text-align:center;margin-bottom:26px}
+.invite-head h1{font-size:clamp(32px,7vw,49px)}
+.copy{text-align:center;max-width:480px;margin:20px auto;line-height:1.8;font-size:16px}
+.datebox{max-width:440px;margin:25px auto;padding:20px 12px}
+.datebox .date{font-size:clamp(20px,5vw,26px);letter-spacing:.08em;color:var(--rose-deep);margin-top:12px}
+.school{line-height:1.7;color:var(--muted);font-size:15px}
+.lunch{font-size:16px;line-height:1.85;max-width:470px;margin:20px auto;text-align:center}
+.count-wrap{max-width:490px;margin:32px auto;padding:24px 12px}
+.count-wrap h2{font-size:25px;margin:7px 0 20px}
+.count-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:390px;margin:auto}
+.count-unit{padding:13px 3px 11px;background:linear-gradient(180deg,#fffdfc,#f8e9ec);border:1px solid #dcb9c1;outline:1px solid #ead5d8;outline-offset:2px}
+.count-unit strong{display:block;font-size:clamp(22px,5vw,29px);font-weight:normal;color:var(--rose-deep);font-variant-numeric:tabular-nums}
+.count-unit span{display:block;margin-top:5px;font:9px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.location{text-align:center;margin:30px auto 12px}
+.location p{line-height:1.7;color:var(--muted);font-size:14px}
+.thanks{text-align:center;font-style:italic;font-size:17px;color:var(--rose-deep);margin:26px 0 4px}
+.footnote{text-align:center;font:9px Arial,sans-serif;letter-spacing:.2em;color:#b28e95;margin-top:23px}
+@media(max-width:430px){main{padding:10px 8px 28px}.sheet{padding:22px 13px}.sheet:before{inset:7px}.sheet:after{inset:12px}.corner{font-size:23px}.count-grid{gap:6px}.count-unit{padding:12px 1px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+ <section class="sheet cover" id="cover">
+  <div class="cover-card">
+   <div class="ornate cover-inner">
+    <span class="corner tl">❧</span><span class="corner tr">❧</span>
+    <span class="corner bl">❧</span><span class="corner br">❧</span>
+    <div class="flourish">✧ ── ✧ ── ✧</div>
+    <p class="kicker">Con mucha alegría</p>
+    <p class="sub">Estás invitado a celebrar</p>
+    <h1>Davinia<br>Reyna Salguero</h1>
+    <p class="sub">Promoción 2026</p>
+    <svg class="cap" viewBox="0 0 64 48" aria-label="Birrete de graduación" role="img">
+      <path d="M4 15 32 4l28 11-28 12L4 15Z" fill="#a96f7d" stroke="#87515f" stroke-width="1.5"/>
+      <path d="M16 21v11c9 7 23 7 32 0V21L32 28 16 21Z" fill="#d7aab4" stroke="#a96f7d" stroke-width="1.4"/>
+      <path d="M58 16v17" stroke="#a96f7d" stroke-width="2"/>
+      <circle cx="58" cy="35" r="2.5" fill="#c9ad91"/>
+    </svg>
+    <div class="flourish">❦</div>
+    <button class="open-btn" id="openInvite" type="button">Abrir invitación</button>
+    <p class="kicker" style="margin-top:27px">12 · 12 · 2026</p>
+    <span class="corner" style="position:absolute;top:50%;left:9px;font-size:18px">✧</span>
+    <span class="corner" style="position:absolute;top:50%;right:9px;font-size:18px">✧</span>
+   </div>
+  </div>
+ </section>
+
+ <section class="sheet hidden" id="invitation">
+  <div class="ornate">
+   <span class="corner tl">❧</span><span class="corner tr">❧</span>
+   <span class="corner bl">❧</span><span class="corner br">❧</span>
+   <div class="invite-head">
+    <div class="flourish">✧ ── ❦ ── ✧</div>
+    <p class="kicker">Promoción 2026</p>
+    <h1>Davinia Reyna Salguero</h1>
+    <p class="sub">Tiene el agrado de invitarte</p>
+   </div>
+   <p class="copy">Tengo el agrado de invitarte a compartir conmigo un momento muy especial:</p>
+   <div class="ornate datebox">
+    <span class="corner tl">❧</span><span class="corner tr">❧</span>
+    <p class="kicker">Celebración</p>
+    <h2>Mi acto de graduación</h2>
+    <p class="school">Colegio Gabriel René Moreno<br>Fe y Alegría</p>
+    <div class="date">12 de diciembre de 2026</div>
+   </div>
+   <p class="lunch">Al finalizar el acto, te espero para compartir un almuerzo y celebrar juntos este logro.</p>
+   <p class="thanks">¡Será un gusto contar con tu presencia!</p>
+   <div class="ornate count-wrap">
+    <span class="corner tl">❧</span><span class="corner tr">❧</span>
+    <p class="kicker">La espera termina pronto</p>
+    <h2>Cuenta regresiva</h2>
+    <div class="count-grid" aria-live="polite">
+     <div class="count-unit"><strong id="days">--</strong><span>Días</span></div>
+     <div class="count-unit"><strong id="hours">--</strong><span>Horas</span></div>
+     <div class="count-unit"><strong id="minutes">--</strong><span>Minutos</span></div>
+     <div class="count-unit"><strong id="seconds">--</strong><span>Segundos</span></div>
+    </div>
+   </div>
+   <div class="location">
+    <div class="flourish">✧ ── ❦ ── ✧</div>
+    <p class="kicker">Ubicación del almuerzo</p>
+    <p>Consulta cómo llegar abriendo la ubicación en Google Maps.</p>
+    <a class="map-btn" href="https://maps.app.goo.gl/cQnJv9618Bd7hkAd6?g_st=ac" target="_blank" rel="noopener noreferrer">Ver ubicación</a>
+   </div>
+   <div class="flourish" style="margin-top:34px">✧ ── ❦ ── ✧</div>
+   <p class="footnote">GRACIAS POR ACOMPAÑARME</p>
+   <span class="corner bl">❧</span><span class="corner br">❧</span>
+  </div>
+ </section>
+</main>
+<script>
+document.getElementById('openInvite').addEventListener('click',()=>{
+ const cover=document.getElementById('cover');
+ const invitation=document.getElementById('invitation');
+ cover.classList.add('hidden');
+ invitation.classList.remove('hidden');
+ invitation.classList.add('reveal');
+ window.scrollTo({top:0,behavior:'smooth'});
+});
+function tick(){
+ const target=new Date('2026-12-12T00:00:00-04:00').getTime();
+ let ms=Math.max(0,target-Date.now());
+ const vals=[Math.floor(ms/86400000),Math.floor(ms%86400000/3600000),Math.floor(ms%3600000/60000),Math.floor(ms%60000/1000)];
+ ['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));
+}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
