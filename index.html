@@ -49,13 +49,13 @@ h2{font-weight:normal;font-style:italic;font-size:clamp(25px,6vw,36px);color:var
 .cover-card{width:min(100%,470px);padding:18px;background:linear-gradient(135deg,#f7e7eb,#fffaf8 48%,#f4e1e5);border:1px solid #d6aab4;box-shadow:0 22px 55px var(--shadow)}
 .cover-inner{padding:clamp(38px,9vw,65px) 22px}
 .cover h1{font-size:clamp(37px,9vw,59px)}
-.open-btn,.map-btn{
+.open-btn,.map-btn,.rsvp-btn{
  display:inline-block;cursor:pointer;text-decoration:none;margin-top:20px;padding:13px 25px;
  color:#fffaf8;background:linear-gradient(135deg,#b77f8c,#98616f);
  border:1px solid #8e5967;outline:1px solid #d7b1b8;outline-offset:3px;
  text-transform:uppercase;letter-spacing:.17em;font:10px Arial,sans-serif;transition:.2s;
 }
-.open-btn:hover,.map-btn:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.open-btn:hover,.map-btn:hover,.rsvp-btn:hover{filter:brightness(1.06);transform:translateY(-2px)}
 .hidden{display:none!important}
 .reveal{animation:reveal .8s ease both}
 @keyframes reveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
@@ -123,9 +123,17 @@ h2{font-weight:normal;font-style:italic;font-size:clamp(25px,6vw,36px);color:var
     <p class="kicker">Celebración</p>
     <h2>Mi acto de graduación</h2>
     <p class="school">Colegio Gabriel René Moreno<br>Fe y Alegría</p>
-    <div class="date">12 de diciembre de 2026<br>9:00a.m.</div>
+    <div class="date">12 de diciembre de 2026 · 9:00 a. m.</div>
    </div>
    <p class="lunch">Al finalizar el acto, te espero para compartir un almuerzo y celebrar juntos este logro.</p>
+   <div class="ornate count-wrap" style="max-width:440px;margin-top:24px;margin-bottom:28px">
+    <span class="corner tl">❧</span><span class="corner tr">❧</span>
+    <p class="kicker">Agradeceré tu confirmación</p>
+    <h2 style="font-size:24px">¿Me acompañas?</h2>
+    <a class="rsvp-btn" 
+href="https://wa.me/59168858519?text=Confirmo%20mi%20asistencia"
+ target="_blank" rel="noopener noreferrer">Confirmar asistencia</a>
+   </div>
    <p class="thanks">¡Será un gusto contar con tu presencia!</p>
    <div class="ornate count-wrap">
     <span class="corner tl">❧</span><span class="corner tr">❧</span>
